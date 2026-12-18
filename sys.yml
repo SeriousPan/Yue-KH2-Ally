@@ -1,0 +1,439 @@
+- id: 0x0520
+  en: Yue
+  sp: Yue
+  fr: Yue
+  gr: Yue
+  it: Yue
+- id: 0x32F3
+  en: Frizzle
+  sp: Ataque Igneo
+  fr: Superflamme
+  gr: Zischel
+  it: Flammasfera
+- id: 0x32F5
+  en: Crackle
+  sp: Helada
+  fr: Superglace
+  gr: Knack
+  it: Iceberg
+- id: 0x32F7
+  en: Zapple
+  sp: Descarga
+  fr: Superfoudre
+  gr: Zack
+  it: Superfulmine
+- id: 0x32F9
+  en: Moreheal
+  sp: Casicuración
+  fr: Soins avancés 
+  gr: Mehrheilung
+  it: Ipercura
+- id: 0x3925
+  en: Magic Burst
+  sp: Explosión Mágica
+- id: 0x05CE
+  en: Bronze Sword
+  sp: Bronze Sword
+  fr: Bronze Sword
+  gr: Bronze Sword
+  it: Bronze Sword
+- id: 0x05CF
+  en: A simple sword of bronze.
+  sp: A simple sword of bronze.
+  fr: A simple sword of bronze.
+  gr: A simple sword of bronze.
+  it: A simple sword of bronze.
+- id: 0x228F
+  en: Iron Sword
+  sp: Iron Sword
+  fr: Iron Sword
+  gr: Iron Sword
+  it: Iron Sword
+- id: 0x2290
+  en: Made of Iron. Beloved in the arena.
+  sp: Made of Iron. Beloved in the arena.
+  fr: Made of Iron. Beloved in the arena.
+  gr: Made of Iron. Beloved in the arena.
+  it: Made of Iron. Beloved in the arena.
+- id: 0x2291
+  en: Silver Rapier
+  sp: Silver Rapier
+  fr: Silver Rapier
+  gr: Silver Rapier
+  it: Silver Rapier
+- id: 0x2292
+  en: Cool, slender sword made of Silver.
+  sp: Cool, slender sword made of Silver.
+  fr: Cool, slender sword made of Silver.
+  gr: Cool, slender sword made of Silver.
+- id: 0x2293
+  en: Cautery Sword
+  sp: Cautery Sword
+  fr: Cautery Sword
+  gr: Cautery Sword
+  it: Cautery Sword
+- id: 0x2294
+  en: A well-balanced Sword that looks like 
+
+      a piercing flame when swung. 
+  sp: A well-balanced Sword that looks like 
+
+      a piercing flame when swung. 
+  fr: A well-balanced Sword that looks like 
+
+      a piercing flame when swung. 
+  gr: A well-balanced Sword that looks like 
+
+      a piercing flame when swung. 
+  it: A well-balanced Sword that looks like 
+
+      a piercing flame when swung. 
+- id: 0x2295
+  en: Falcon Blade
+  sp: Falcon Blade
+  fr: Falcon Blade
+  gr: Falcon Blade
+  it: Falcon Blade
+- id: 0x2296
+  en: A Sword that makes it easier to land
+
+      multiple hits.
+  sp: A Sword that makes it easier to land
+
+      multiple hits.
+  fr: A Sword that makes it easier to land
+
+      multiple hits.
+  gr: A Sword that makes it easier to land
+
+      multiple hits.
+- id: 0x2297
+  en: Metal Slime Sword
+  sp: Metal Slime Sword
+  fr: Metal Slime Sword
+  gr: Metal Slime Sword
+  it: Metal Slime Sword
+- id: 0x2298
+  en: A Sword that is said to easily kill
+
+      monsterds made of metal. 
+  sp: A Sword that is said to easily kill
+
+      monsterds made of metal. 
+  fr: A Sword that is said to easily kill
+
+      monsterds made of metal. 
+  gr: A Sword that is said to easily kill
+
+      monsterds made of metal. 
+  it: A Sword that is said to easily kill
+
+      monsterds made of metal. 
+- id: 0x2299
+  en: Stardust Sword
+  sp: Stardust Sword
+  fr: Stardust Sword
+  gr: Stardust Sword
+  it: Stardust Sword
+- id: 0x229A
+  en: A Sword that provides a balanced boost.
+  sp: A Sword that provides a balanced boost.
+  fr: A Sword that provides a balanced boost.
+  gr: A Sword that provides a balanced boost.
+  it: A Sword that provides a balanced boost.
+- id: 0x229B
+  en: 1000-Fold Katana
+  sp: 1000-Fold Katana
+  fr: 1000-Fold Katana
+  gr: 1000-Fold Katana
+  it: 1000-Fold Katana
+- id: 0x229C
+  en: A Sword so finely crafted that it
+
+     is said to pierce any defense.
+  sp: A Sword so finely crafted that it
+
+     is said to pierce any defense.
+  fr: A Sword so finely crafted that it
+
+     is said to pierce any defense.
+  gr: A Sword so finely crafted that it
+
+     is said to pierce any defense.
+  it: A Sword so finely crafted that it
+
+     is said to pierce any defense.
+- id: 0x229D
+  en: Uber Falcon Blade
+  sp: Uber Falcon Blade
+  fr: Uber Falcon Blade
+  gr: Uber Falcon Blade
+  it: Uber Falcon Blade
+- id: 0x229E
+  en: The Falcon Blades flauntier sibling.
+  sp: The Falcon Blades flauntier sibling.
+  fr: The Falcon Blades flauntier sibling.
+  gr: The Falcon Blades flauntier sibling.
+  it: The Falcon Blades flauntier sibling.
+- id: 0x229F
+  en: Void Sword
+  sp: Void Sword
+  fr: Void Sword
+  gr: Void Sword
+  it: Void Sword
+- id: 0x22A0
+  en: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  sp: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  fr: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  gr: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  it: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+- id: 0x537F
+  en: Void Sword+
+  sp: Void Sword+
+  fr: Void Sword+
+  gr: Void Sword+
+  it: Void Sword+
+- id: 0x5380
+  en: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  sp: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  fr: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  gr: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+  it: A two-pronged sword that can take
+
+      enemies by surprise with its strength.
+- id: 0x3DFE
+  en: Sword of Kings
+  sp: Sword of Kings
+  fr: Sword of Kings
+  gr: Sword of Kings
+  it: Sword of Kings
+- id: 0x3DFF
+  en: The most powerful of Swords. It has
+
+      been wielded by many Legendary Heroes.
+  sp: The most powerful of Swords. It has
+
+      been wielded by many Legendary Heroes.
+  fr: The most powerful of Swords. It has
+
+      been wielded by many Legendary Heroes.
+  gr: The most powerful of Swords. It has
+
+      been wielded by many Legendary Heroes.
+  it: The most powerful of Swords. It has
+
+      been wielded by many Legendary Heroes.
+- id: 0x3E54
+  en: Legends Sword
+  sp: Legends Sword
+  fr: Legends Sword
+  gr: Legends Sword
+  it: Legends Sword
+- id: 0x3E55
+  en: Toy-like sword liked by children.
+  sp: Toy-like sword liked by children.
+  fr: Toy-like sword liked by children.
+  gr: Toy-like sword liked by children.
+  it: Toy-like sword liked by children.
+- id: 0x4E39
+  en: Padre´s Blade
+  sp: Padre´s Blade
+  fr: Padre´s Blade
+  gr: Padre´s Blade
+  it: Padre´s Blade
+- id: 0x4E3A
+  en: Blade of a black-robed swordsman.
+  sp: Blade of a black-robed swordsman.
+  fr: Blade of a black-robed swordsman.
+  gr: Blade of a black-robed swordsman.
+  it: Blade of a black-robed swordsman.
+- id: 0x4E3B
+  en: Padre´s Blade+
+  sp: Padre´s Blade+
+  fr: Padre´s Blade+
+  gr: Padre´s Blade+
+  it: Padre´s Blade+
+- id: 0x4E3C
+  en: Blade of a black-robed swordsman.
+  sp: Blade of a black-robed swordsman.
+  fr: Blade of a black-robed swordsman.
+  gr: Blade of a black-robed swordsman.
+  it: Blade of a black-robed swordsman.
+- id: 0x4E3D
+  en: Nereus Sword 
+  sp: Nereus Sword 
+  fr: Nereus Sword 
+  gr: Nereus Sword 
+  it: Nereus Sword 
+- id: 0x4E3E
+  en: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  sp: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  fr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  gr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  it: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+- id: 0x4E3F
+  en: Maeve´s Blade+
+  sp: Maeve´s Blade+
+  fr: Maeve´s Blade+
+  gr: Maeve´s Blade+
+  it: Maeve´s Blade+
+- id: 0x4E40
+  en: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  sp: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  fr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  gr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  it: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+- id: 0x4E41
+  en: Maeve´s Blade++
+  sp: Maeve´s Blade++
+  fr: Maeve´s Blade++
+  gr: Maeve´s Blade++
+  it: Maeve´s Blade++
+- id: 0x4E42
+  en: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  sp: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  fr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  gr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  it: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+- id: 0x4E43
+  en: Maeve´s Blade+++
+  sp: Maeve´s Blade+++
+  fr: Maeve´s Blade+++
+  gr: Maeve´s Blade+++
+  it: Maeve´s Blade+++
+- id: 0x4E44
+  en: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  sp: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  fr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  gr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  it: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+- id: 0x4E45
+  en: Maeve´s Blade++++
+  sp: Maeve´s Blade++++
+  fr: Maeve´s Blade++++
+  gr: Maeve´s Blade++++
+  it: Maeve´s Blade++++
+- id: 0x4E46
+  en: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  sp: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  fr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  gr: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
+  it: Filled with the hopes and dreams of
+
+      the Weddie people, visions of their
+
+      oceans fill the blade.
